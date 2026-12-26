@@ -12,7 +12,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas. Crio aplicações web com
 
 **Desenvolvedor Júnior na IT-One**
 
-Trabalho em projetos do Easy, sistema da empresa. Nem tudo o que faço está no GitHub. Também atuo com Data Warehouse (DW) e com a migração de bancos de dados de SQL para SAP HANA.
+Trabalho em projetos do Easy, sistema da empresa. Nem tudo o que faço está no GitHub.
 
 ## Tecnologias
 
