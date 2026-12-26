@@ -1,38 +1,23 @@
 # Gustavo Macedo
 
-**Software developer from Brazil, focused on back-end and web applications.**
+**Desenvolvedor de software, com foco em back-end e aplicações web.**
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-maced/) · [Live project](https://www.atraseven.com.br) · [Source code](https://github.com/Tuctilas/atraseven-site)
+[LinkedIn](https://www.linkedin.com/in/gustavo-maced/) · [Projeto no ar](https://www.atraseven.com.br) · [Código-fonte](https://github.com/Tuctilas/atraseven-site)
 
-I hold a degree in Systems Analysis and Development. I like turning a manual routine into software that people actually use.
+Sou formado em Análise e Desenvolvimento de Sistemas. Gosto de transformar uma rotina manual em um sistema que as pessoas usam de verdade.
 
-## Featured project: ATRA SEVEN
+## Projeto em destaque: ATRA SEVEN
 
-Website and maintenance report system for an industrial gearbox service company.
+Site e sistema de relatórios de manutenção para uma empresa de assistência técnica em redutores industriais.
 
-| Area | What it does |
+| Área | O que faz |
 | --- | --- |
-| Shop floor tablets | Technicians fill in reports even when the network drops |
-| Office | Reviews reports, manages clients and prints PDFs |
-| Cash flow | Tracks income and expenses with a monthly dashboard |
-| Access control | Module-based permissions enforced on the server |
-| Quality | API tests with Vitest and end-to-end tests with Playwright |
+| Tablets no galpão | Os técnicos preenchem relatórios mesmo quando a rede cai |
+| Escritório | Revisa relatórios, gerencia clientes e gera PDFs |
+| Caixa | Controla entradas e saídas, com um painel mensal |
+| Controle de acesso | Permissões por módulo, validadas no servidor |
+| Qualidade | Testes de API com Vitest e de ponta a ponta com Playwright |
 
-## Toolbox
+## Tecnologias
 
 ![TypeScript, JavaScript, HTML, CSS, Node.js, Express, Cloudflare, Supabase](https://skillicons.dev/icons?i=ts,js,html,css,nodejs,express,cloudflare,supabase)
-
-<details>
-  <summary>Versão em português</summary>
-
-Desenvolvedor de software do Brasil. Crio aplicações web com TypeScript e JavaScript, e o que mais gosto é o back-end.
-
-Formado em Análise e Desenvolvimento de Sistemas.
-
-### [ATRA SEVEN](https://www.atraseven.com.br)
-
-Site e sistema de relatórios de manutenção para uma empresa de assistência técnica em redutores industriais. Os técnicos preenchem os relatórios em tablets no galpão, mesmo quando a rede cai, e o escritório acompanha tudo online.
-
-Roda em Cloudflare Pages, D1 e R2, com controle de acesso por módulo e testes automatizados de API e ponta a ponta. [Ver o código](https://github.com/Tuctilas/atraseven-site)
-
-</details>
