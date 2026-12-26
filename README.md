@@ -4,6 +4,8 @@ Software developer from Brazil. I build web applications with TypeScript and Jav
 
 Degree in Systems Analysis and Development.
 
+[LinkedIn](https://www.linkedin.com/in/gustavo-maced/)
+
 ## Selected work
 
 ### [ATRA SEVEN](https://www.atraseven.com.br)
