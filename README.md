@@ -1,20 +1,24 @@
 # Gustavo Macedo
 
-Software developer from Brazil. I build web applications with TypeScript and JavaScript, and I enjoy the back-end side most.
+**Software developer from Brazil, focused on back-end and web applications.**
 
-Degree in Systems Analysis and Development.
+[LinkedIn](https://www.linkedin.com/in/gustavo-maced/) · [Live project](https://www.atraseven.com.br) · [Source code](https://github.com/Tuctilas/atraseven-site)
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-maced/)
+I hold a degree in Systems Analysis and Development. I like turning a manual routine into software that people actually use.
 
-## Selected work
+## Featured project: ATRA SEVEN
 
-### [ATRA SEVEN](https://www.atraseven.com.br)
+Website and maintenance report system for an industrial gearbox service company.
 
-Website and maintenance report system for an industrial gearbox service company. Technicians fill in reports on shop floor tablets, even when the network drops, and the office reviews them online.
+| Area | What it does |
+| --- | --- |
+| Shop floor tablets | Technicians fill in reports even when the network drops |
+| Office | Reviews reports, manages clients and prints PDFs |
+| Cash flow | Tracks income and expenses with a monthly dashboard |
+| Access control | Module-based permissions enforced on the server |
+| Quality | API tests with Vitest and end-to-end tests with Playwright |
 
-Runs on Cloudflare Pages, D1 and R2, with module-based access control and automated API and end-to-end tests. [View the code](https://github.com/Tuctilas/atraseven-site)
-
-## Stack
+## Toolbox
 
 ![TypeScript, JavaScript, HTML, CSS, Node.js, Express, Cloudflare, Supabase](https://skillicons.dev/icons?i=ts,js,html,css,nodejs,express,cloudflare,supabase)
 
