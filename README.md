@@ -12,8 +12,6 @@ Sou formado em Análise e Desenvolvimento de Sistemas. Crio aplicações web com
 
 **Desenvolvedor Júnior na IT-One**
 
-Trabalho em projetos do Easy, sistema da empresa. Nem tudo o que faço está no GitHub.
-
 ## Tecnologias
 
 **Front-end**
