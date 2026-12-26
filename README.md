@@ -12,7 +12,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas. Crio aplicações web com
 
 **Desenvolvedor Júnior na IT-One**
 
-Trabalho em projetos do Easy, sistema da empresa. Nem tudo o que faço está no GitHub.
+Trabalho em projetos do Easy, sistema da empresa. Nem tudo o que faço está no GitHub. Também atuo com Data Warehouse (DW) e com a migração de bancos de dados de SQL para SAP HANA.
 
 ## Tecnologias
 
@@ -22,7 +22,7 @@ Trabalho em projetos do Easy, sistema da empresa. Nem tudo o que faço está no 
 
 **Back-end e dados**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge) ![SAP HANA](https://img.shields.io/badge/SAP_HANA-0FAAFF?style=for-the-badge&logo=sap&logoColor=white) ![Data Warehouse](https://img.shields.io/badge/Data_Warehouse-5A45A0?style=for-the-badge)
 
 **Testes**
 
